@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Wisatawan - Bangka Island</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-detail">
+        <div class="logo">BANGKA<span>ISLAND</span></div>
+            <nav>
+            <div class="nav-container">
+                <a href="index.html">Beranda</a>
+                <a href="budaya.html">Budaya</a>
+                <a href="sejarah.html">Sejarah</a>
+                <a href="akomodasi.html">Fasilitas</a>
+                <a href="transportasi.html">Transportasi</a>
+                <a href="belanja.html">Belanja</a>
+                <a href="formuli-pendaftaran.html">Pendaftaran</a>
+            </div>
+        </nav>
+    </header>
+
+    <article class="content-wrapper">
+        <nav class="breadcrumb">Layanan &nbsp;>&nbsp; Registrasi Pengunjung</nav>
+        
+        <h1 class="content-title">Pendaftaran Kunjungan</h1>
+        
+        <div class="content-text">
+            <p class="first-paragraph">
+                Silakan lengkapi data diri Anda untuk pendataan wisatawan di Kabupaten Bangka. Data ini akan digunakan untuk keperluan statistik pariwisata dan peningkatan layanan fasilitas publik.
+            </p>
+        </div>
+
+        <form action="https://formspree.io/f/your-id-here" method="POST" style="margin-top: 30px;">
+            
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">NAMA LENGKAP</label>
+                <input type="text" name="full_name" placeholder="Nama sesuai identitas" required 
+                style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body);">
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">NOMOR INDUK KEPENDUDUKAN (NIK)</label>
+                <input type="text" name="nik" placeholder="16 digit angka NIK" required pattern="[0-9]{16}" title="NIK harus berjumlah 16 digit angka"
+                style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body);">
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">ALAMAT EMAIL</label>
+                <input type="email" name="email" placeholder="contoh@mail.com" required 
+                style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body);">
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">JUMLAH ORANG DALAM ROMBONGAN</label>
+                <input type="number" name="guest_count" min="1" max="100" placeholder="1" required 
+                style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body);">
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">DESTINASI YANG AKAN DIKUNJUNGI</label>
+                <select name="destination" style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body); background: white;">
+                    <option value="parai">Pantai Parai Tenggiri (RP 30.000)</option>
+                    <option value="kaolin">Danau Kaolin (RP 45.000)</option>
+                    <option value="museum">Museum Timah (RP 15.000)</option>
+                    <option value="mangrove">Mangrove Munjang Kurau Barat (RP 100.000)</option>
+                    <option value="celosia">Celosia Garden (RP 70.000)</option>
+                    <option value="keliling">Keliling Kabupaten Bangka (RP 600.000)</option>
+                </select>
+            </div>
+
+            <div style="margin-bottom: 35px;">
+                <label style="display: block; font-weight: 600; margin-bottom: 10px; font-family: var(--font-nav); font-size: 0.75rem; letter-spacing: 1px;">CATATAN TAMBAHAN</label>
+                <textarea name="notes" rows="4" placeholder="Tuliskan jika ada kebutuhan khusus..." 
+                style="width: 100%; padding: 15px; border: 1px solid #eee; border-radius: 10px; font-family: var(--font-body);"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="border: none; cursor: pointer; padding: 18px 45px;">Kirim Data</button>
+            
+        </form>
+
+    </article>
+
+    <footer>
+        <div class="logo" style="color: white; margin-bottom: 20px;">BANGKA<span>ISLAND</span></div>
+        <p>Mari lestarikan keasrian alam dan kearifan lokal Bangka.</p>
+        <div class="copyright">
+            &copy; 2026 Wonderful Bangka - Pendaftaran Pengunjung.
+        </div>
+    </footer>
+
+</body>
+</html>
